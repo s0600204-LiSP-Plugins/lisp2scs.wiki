@@ -1,0 +1,16 @@
+::
+
+    Encapsulating Node: Sub
+    
+    Sub Nodes:
+        Required:
+            SubType         enum          "M"   (Midi)
+                                        | "F"   (Audio)
+                                        | "S"   (Fade Out And/Or Stop)
+                                        | "L"   (Volume Level Change)
+                                        | "K"   (Lighting Control)
+        Optional:
+            SubDescription  string
+            DefSubDes       bool int    Indicates whether <SubDescription/> is default
+            RelStartMode    enum        "ae_prev_sub" | "as_cue"
+            RelStartTime    integer     <milliseconds>
