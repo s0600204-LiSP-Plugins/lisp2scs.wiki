@@ -1,0 +1,19 @@
+::
+
+    Encapsulating Node: Cue
+
+    Sub Nodes:
+        Required:
+            CueID               string      e.g. "Q1"
+            Description         string
+            Sub                 elements    At least one required
+        Optional:
+            PageNo              string
+            WhenReqd            string      like a second description
+            DefDes              bool int    Indicates whether <Description/> is default
+            Enabled             bool int
+            ActivationMethod    enum        "auto" | <??>
+        Seem optional, but may be required if ActivationMethod == "auto":
+            AutoActivateCue     string      CueId
+            AutoActivatePosn    enum        "start" | <??>
+            AutoActivateTime    integer     <milliseconds>
