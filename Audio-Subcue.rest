@@ -1,0 +1,31 @@
+
+::
+
+  SubCue enum value: "F"
+
+  Encapsulating Node: AudioFile
+
+  Sub Nodes:
+      Required:
+          FileName - string; relational path to file
+
+      Optional:
+          FadeInTime      integer     <milliseconds>
+          FadeOutTime     integer     <milliseconds>
+          StartAt         integer     <milliseconds>
+          EndAt           integer     <milliseconds>
+          Loop            integer
+          LoopStart       integer     <milliseconds>
+          LoopEnd         integer     <milliseconds>
+
+          LogicalDev{x}   string      device name
+          DBLevel{x}      float       volume
+          Pan{x}          integer
+
+          LvlPtLvlSelA    ??          ["LvlIndiv"]
+          LvlPtPanSelA    ??          ["PanUseAudDev"]
+          LvlPt           array
+              LvlPtType                   ["FadeIn", "End"]
+              LvlPtItem       array
+                  LvlPtItemLogicalDev     string      device name
+                  LvlPtItemRelDBLevel     float       volume
